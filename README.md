@@ -119,6 +119,14 @@ Loops and Iterations
    * * *
   * * * *
 ```
+Function
+
+1. Find factorial of a number using recursive function.
+2. Find fibonacci sequence using recursive function (hint:-- 1,2,3,5,8......like that).
+
+## Unit-4
+1. Write a program to enter 2-D matrix and printing the output.
+2. Write a program to find largest no. in matrix. 
 ## Need Help?
 
 Got a doubt or need help with a question? Feel free to reach out to our Coding Club. We're happy to help!
