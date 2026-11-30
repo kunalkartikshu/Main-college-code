@@ -126,7 +126,8 @@ Function
 
 ## Unit-4
 1. Write a program to enter 2-D matrix and printing the output.
-2. Write a program to find largest no. in matrix. 
+2. Write a program to find largest no. in matrix.
+3. write a program to take input of 2d matrix and find smallest and largest No..
 ## Need Help?
 
 Got a doubt or need help with a question? Feel free to reach out to our Coding Club. We're happy to help!
